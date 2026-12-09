@@ -1,3 +1,3 @@
 ---
-title: articles
+title: 文章
 ---
