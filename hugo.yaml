@@ -1,25 +1,24 @@
-
 baseURL: "https://guaning.cc/"
 locale: "zh-Hans-CN"
 title: "Aquaflu Wiki"
 theme: "hugo-book"
 
-# 默认语言
 defaultContentLanguage: zh
-
-# 保留 URL 大小写
 disablePathToLower: true
-
-# 显示 Git 最后修改时间
 enableGitInfo: true
 
-# Hugo Book 配置
 params:
   BookTheme: "auto"
   BookToC: true
   BookSection: "docs"
+  BookRepo: "https://github.com/aquaflu/aquaflu-wiki"
+  BookLastChangeLink: "{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}"
+  BookEditLink: true
+  BookDateFormat: "2006-01-02"
+  BookSearch: true
+  BookComments: true
+  BookServiceWorker: true
 
-# 导航菜单
 menu:
   before:
     - name: "首页"
@@ -37,7 +36,6 @@ menu:
       params:
         bookNewTab: true
 
-# Markdown 配置
 markup:
   goldmark:
     renderer:
@@ -49,3 +47,7 @@ markup:
   tableOfContents:
     startLevel: 1
     endLevel: 6
+
+services:
+  disqus:
+    shortname: "你的-disqus-shortname"
