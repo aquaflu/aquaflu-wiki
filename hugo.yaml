@@ -1,0 +1,37 @@
+
+baseURL: "https://guaning.cc/"
+locale: "zh-Hans-CN"
+title: "Aquaflu Wiki"
+theme: "hugo-book"
+
+# 默认语言
+defaultContentLanguage: zh
+
+# 保留 URL 大小写
+disablePathToLower: true
+
+# 显示 Git 最后修改时间
+# enableGitInfo: true
+
+# Hugo Book 配置
+params:
+  BookTheme: "auto"
+  BookToC: true
+  BookSection: "docs"
+
+# 导航菜单
+menu:
+  after:
+    - name: "博客"
+      pageRef: "/posts/"
+      weight: 10
+
+# Markdown 配置
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+  tableOfContents:
+    startLevel: 1
+    endLevel: 6
